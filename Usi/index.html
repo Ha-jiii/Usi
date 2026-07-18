@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+    <title> Usi </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://kit.fontawesome.com/72d5c8080c.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div id="intro-video-overlay" class="intro-video-overlay">
+      <div class="intro-split intro-split-left"></div>
+      <div class="intro-split intro-split-right"></div>
+      <video id="intro-video" autoplay muted playsinline>
+        <source src="vid/vid1.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <!-- starts Navbar -->
+<header id=home>
+
+<div id="header">
+  <div class="navbars">
+      <div class="logo"><a href="#">Usi<b>Folio</b></a></div>
+    <ul class="links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#Language">Coding Languages</a></li>
+      <li><a href="#Skills">Skills</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+    </ul>
+      <div class="toggle_btn">
+        <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+      <div class="dropdown_menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#Language">Coding Languages</a></li>
+        <li><a href="#Skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+      </div>
+
+      <script>
+        const toggleBtn = document.querySelector('.toggle_btn')
+        const toggleBtnIcon = document.querySelector('.toggle_btn i')
+        const dropDownMenu = document.querySelector('.dropdown_menu')
+
+        toggleBtn.onclick = function () {
+          dropDownMenu.classList.toggle('open')
+          const isOpen = dropDownMenu.classList.contains('open')
+
+          toggleBtnIcon.classList = isOpen
+          ? 'fa-solid fa-xmark'
+          : 'fa-solid fa-bars'
+        }
+      </script>
+  <!-- End Navbar -->
+
+  <div class="container">
+  <div class="text-box reveal-on-load">
+      <p>I'm</p>
+      <h1>Francis Usi</h1>
+      <h3>A Future Web Designer | Computer Operator | Help Desk & IT Support | Networks and Systems Administrator</h3>
+  </div>
+  </div>
+</div>
+</header>
+<!-- About me Start -->
+<div id="about" class="reveal-section">
+  <div class="container">
+    <div class="row">
+      <div class="about-col-1 reveal-item">
+        <img src="img\user9.jpg">
+      </div>
+      <div class="about-col-2 reveal-item">
+        <h1 class="sub-title">About Me</h1>
+        <p>I am a student taking Bachelor's of Science information Technology at
+          Centro Escolar University Malolos. I have experience creating a website
+          and website designing. Strong creativity and communication skills.</p>
+
+        <div class="tab-titles">
+          <p class="tab-links" onclick="opentab('education')">Education</p>
+          <p class="tab-links" onclick="opentab('achievements')">Achievements</p>
+        </div>
+        <div class="tab-contents" id="education">
+          <ul>
+            <li><span>2010-2016</span><br> St. Michael School Inc.</li>
+            <li><span>2016-2020</span><br> San Miguel Academy Inc.</li>
+            <li><span>2020-2022</span><br> Pampanga Colleges Inc.</li>
+            <li><span>2022-Present</span><br>Centro Escolar University Malolos</li>
+          </ul>
+        </div>
+        <div class="tab-contents" id="achievements">
+          <ul>
+            <li>
+              <a href="Certificates/Tesda&amp;Coursera/NC2-USi.pdf" target="_blank" rel="noopener noreferrer">
+                <span>Feb 06, 2023 - Feb 05, 2028</span><br>National Certificate II in Computer Systems Serciving
+              </a>
+            </li>
+            <li>
+              <a href="Certificates\Tesda&Coursera\Fortinet Certified Associate in Cybersecurity.pdf" target="_blank" rel="noopener noreferrer">
+                <span>Apr 21, 2026 - April 21, 2028</span><br>Fortinet Certified Associate in Cybersecurity
+              </a>
+            </li>
+            <li>
+              <a href="Certificates\Tesda&Coursera\Fortinet Certified Fundamentals in Cybersecurity.pdf" target="_blank" rel="noopener noreferrer">
+                <span>Apr 27, 2026 - April 27, 2028</span><br>Fortinet Certified Fundamentals in Cybersecurity
+              </a>
+            </li>
+            <li>
+              <a href="Certificates/Tesda&amp;Coursera/Create a Resume and Cover Letter with Word.pdf" target="_blank" rel="noopener noreferrer">
+                <span>Aug 29, 2022</span><br>Create a Resume and Cover Letter with Word
+              </a>
+            </li>
+            <li>
+              <a href="Certificates/Tesda&amp;Coursera/Getting Started with Microsoft Word.pdf" target="_blank" rel="noopener noreferrer">
+                <span>Aug 29, 2022</span><br>Getting Started with Microsoft Word
+              </a>
+            </li>
+            <li>
+              <a href="Certificates/Tesda&amp;Coursera/Getting Started with Microsoft PowerPoint.pdf" target="_blank" rel="noopener noreferrer">
+                <span>Sep 05, 2022</span><br>Getting Started with Microsoft Powerpoint
+              </a>
+            </li>
+          </ul>
+        </div>
+    </div>
+  </div>
+
+<script>
+
+  var tablinks = document.getElementsByClassName("tab-links");
+  var tabcontents = document.getElementsByClassName("tab-contents");
+
+  function opentab(tabname){
+    for(tablink of tablinks){
+      tablink.classList.remove("active-link");
+    }
+    for(tabcontent of tabcontents){
+      tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+  }
+
+</script>
+
+</div>
+<!-- About me End -->
+
+<!-- Skill Start -->
+<div id="Language" class="reveal-section">
+  <div class="container">
+    <h1 class="sub-title">What I Used to Build</h1>
+    <div class="services-list">
+      <div>
+        <i class="fa-solid fa-code"></i>
+        <h2>Front-End</h2>
+        <p>HTML, CSS, BOOTSTRAP, & REACT </p>
+      </div>
+      <div class="reveal-item">
+        <i class="fa-solid fa-crop"></i>
+        <h2>Back-End</h2>
+        <p>PYTHON, JAVA, JAVASCRIPT & PHP.</p>
+      </div>
+      <div class="reveal-item">
+        <i class="fa-solid fa-crop"></i>
+        <h2>UI/UX</h2>
+        <p>FIGMA & ADOBE XD</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Skill End -->
+
+<!-- Skills Overview Start -->
+<section id="Skills" class="skills-section reveal-section">
+  <div class="container">
+    <h1 class="sub-title">My Skills</h1>
+    <div class="skills-grid">
+      <div class="skill-card reveal-item">
+        <h3>Core Skills</h3>
+        <ul>
+          <li>IT Support</li>
+          <li>Technical Support</li>
+          <li>Computer Hardware</li>
+          <li>Software Installation</li>
+          <li>Network Troubleshooting</li>
+          <li>System Administration</li>
+          <li>Microsoft Office</li>
+          <li>Google Workspace</li>
+          <li>GitHub</li>
+          <li>Canva</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal-item">
+        <h3>Technical Skills</h3>
+        <ul>
+          <li>Programming</li>
+          <li>Networking</li>
+          <li>Database</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal-item">
+        <h3>Soft Skills</h3>
+        <ul>
+          <li>Communication</li>
+          <li>Time Management</li>
+          <li>Team Collaboration</li>
+          <li>Problem Solving</li>
+          <li>Adaptability</li>
+          <li>Critical Thinking</li>
+          <li>Leadership</li>
+          <li>Attention to Detail</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Skills Overview End -->
+ 
+<!-- Porfolio Start -->
+
+<section id="portfolio" class="reveal-section">
+    <div class="container">
+      <h1 class="sub-title">Projects.</h1>
+      <div class="port-list">
+        <div class="port reveal-item">
+          <img src="img/port7.jpg">
+          <div class="layer">
+            <h3>Flamerkoob</h3>
+            <p>This is Group Works.</p>
+            <p>It's a School Login System.</p>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port8.jpg">
+          <div class="layer">
+            <h3>Flamerbank</h3>
+            <p>This is Group Works.</p>
+            <p>It's a Inquiry System.</p>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port9.jpg">
+          <div class="layer">
+            <h3>Bustos Official</h3>
+            <p>This is Group Works.</p>
+            <p>It's a Official Bustos Website.</p>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port10.jpg">
+          <div class="layer">
+            <h3>FlamerTheatre</h3>
+            <p>This is Group Works.</p>
+            <p>It's a Movie Theatre Website that you can reserve your seat.</p>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port15.png">
+          <div class="layer">
+            <h3>A Smart Reservation System</h3>
+            <p>Booking resort for managing reservations and real-time availability.</p>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port6.jpg">
+          <div class="layer">
+            <h3>To Do List</h3>
+            <p>This Website is about organize your tasks.</p>
+            <a href="https://ha-jiii.github.io/todolist/" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port11.jpg">
+          <div class="layer">
+            <h3>HajiGroove</h3>
+            <p>A Spotify clone music app interface I designed in Figma.</p>
+            <a href="https://www.figma.com/proto/WlTAGJYOEF25a6H4tC5zfR/HajiGroove?node-id=11-69&starting-point-node-id=69%3A8&t=zTC02E2FgiiZwhPa-1" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port12.jpg">
+          <div class="layer">
+            <h3>Interactive Resume</h3>
+            <p>A web-based interactive resume I designed in Figma.</p>
+            <a href="https://embed.figma.com/proto/8E3x2fuu6fUwxVvu6a1QMj/Interactive-Resume?node-id=4-1022&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A1022&embed-host=share" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port13.jpg">
+          <div class="layer">
+            <h3>GameDiverse Pro</h3>
+            <p>A web-based E-commerce I designed in Figma.</p>
+            <a href="https://embed.figma.com/proto/LiWRy9lAT2Hh0GJaHIlr0U/E-commerce--Keyboard-?node-id=1-2&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&embed-host=share" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port14.png">
+          <div class="layer">
+            <h3>Casa Sebastian</h3>
+            <p>A web-based booking resort I designed in Figma.</p>
+            <a href="https://embed.figma.com/proto/CM99fc3hYjdPQUtCIxHJgB/Booking-Resort?node-id=2-90&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="port reveal-item">
+          <img src="img/port16.png">
+          <div class="layer">
+            <h3>Cafe Finder</h3>
+            <p>A modern café discovery platform that helps users find the perfect coffee spot nearby.</p>
+            <a href="https://ha-jiii.github.io/cafe_finder/" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+</section>
+<!-- Footer start -->
+<footer class="reveal-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md">
+          <p class="ft">
+            Here are my social media account. You can message me on Facebook.
+          </p>
+        </div>
+        <div class="col-md">
+          <p class="ft2">
+            Copyright2023 Usi
+
+          <a href="https://web.facebook.com/yuyuusi07/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://twitter.com/BasicallyUsi" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.instagram.com/dathajiii/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/francis-luis-usi-b16000326/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Ha-jiii" target="_blank"><i class="fa-brands fa-github"></i></a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="rtbutton">
+  <a href="#home"><i class="fa-solid fa-circle-up"></i></a>
+  </div>
+<!-- Footer end -->
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>
+    <script>
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible')
+          }
+        })
+      }, { threshold: 0.15 })
+
+      document.querySelectorAll('.reveal-section, .reveal-item, .reveal-on-load').forEach((el) => {
+        revealObserver.observe(el)
+      })
+
+      const introOverlay = document.getElementById('intro-video-overlay')
+      const introVideo = document.getElementById('intro-video')
+
+      function closeIntroVideo() {
+        if (!introOverlay || introOverlay.classList.contains('is-closing')) return
+
+        introOverlay.classList.add('is-closing')
+        setTimeout(() => {
+          introOverlay.classList.add('hidden')
+        }, 900)
+      }
+
+      if (introOverlay && introVideo) {
+        window.addEventListener('scroll', closeIntroVideo, { once: true })
+        document.addEventListener('click', closeIntroVideo, { once: true })
+        introVideo.addEventListener('ended', closeIntroVideo)
+      }
+    </script>
+
+  </body>
+</html>
